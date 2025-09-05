@@ -1,0 +1,27 @@
+{
+  "name": "collection-database",
+  "version": "1.0.0",
+  "description": "Collection Database GAS Project",
+  "main": "src/main.gs",
+  "scripts": {
+    "watch": "clasp push --watch",
+    "push": "clasp push",
+    "pull": "clasp pull",
+    "open": "clasp open",
+    "logs": "clasp logs",
+    "deploy": "clasp deploy",
+    "setup": "clasp login && clasp pull"
+  },
+  "devDependencies": {
+    "@google/clasp": "^2.4.2",
+    "@types/google-apps-script": "^1.0.83"
+  },
+  "keywords": [
+    "google-apps-script",
+    "gas",
+    "clasp",
+    "spreadsheet"
+  ],
+  "author": "",
+  "license": "MIT"
+} 

@@ -1,0 +1,7 @@
+**/.git/**
+**/.gitignore
+**/node_modules/**
+**/.claspignore
+**/package*.json
+**/docs/**
+**/README.md
